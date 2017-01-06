@@ -1,5 +1,3 @@
-# Plugins
-
 The functionality of MaSIV is extended using plugins. 
 Plugins are started from the plugins menu in the main MaSIV window.
 The built-in plugins provide simple functionality such as cropping the stack, creating a z-profile, and measuring distances.
