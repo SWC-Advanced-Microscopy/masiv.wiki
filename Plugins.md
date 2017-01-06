@@ -59,7 +59,7 @@ You may update a plugin at the command line as follows:
 
 These commands will be [updated soon to make them more convenient](https://github.com/alexanderbrown/masiv/issues/4).
 
-### Writing plugins
+### Writing your own plugins
 Like the rest of MaSIV, the plugins are written using [object-oriented](https://www.mathworks.com/discovery/object-oriented-programming.html) code.
 Each plugin is a [class](https://www.mathworks.com/help/matlab/ref/classdef.html) that inherits [masivPlugin](https://github.com/alexanderbrown/masiv/blob/master/code/plugins/masivPlugin.m).
 Please see the tutorial plugins for getting started. 
