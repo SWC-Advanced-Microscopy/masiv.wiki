@@ -9,3 +9,37 @@
  - Specify which slices to use. For example, to use every 3rd slice (in an experiment with 3000 slices), the correct settings would be 1, 3, 3000
  - Specify downsampling factor in XY. 10 works nicely for data acquired at 0.5 microns per pixel. A reasonable starting point would be a downsampling factor that will reduce the size of the images to one roughly the number of pixels on your monitor. If the stitched images are 10,000 pixels wide, and your monitor has 1600x1200 pixels, a factor of 6-7 would be about right.
   - The downsampled stack will be created and saved to disk, then the viewer will open.
+
+### Generating a YML for your data
+Should you have a different data set that needs a YML file and so forth, the file itself should be like this:
+
+```
+VoxelSize:
+    x: 1
+    y: 1
+    z: 9
+
+stackName: YH280
+imageBaseDirectory: ../
+```
+
+Then the image file list like this:
+```
+stitchedImages_100/1/section_001_01.tif
+stitchedImages_100/1/section_001_02.tif
+stitchedImages_100/1/section_001_03.tif
+stitchedImages_100/1/section_001_04.tif
+stitchedImages_100/1/section_001_05.tif
+stitchedImages_100/1/section_002_01.tif
+stitchedImages_100/1/section_002_02.tif
+stitchedImages_100/1/section_002_03.tif
+```
+
+The file names of the images don't matter, they just need to be listed. The file name of the list file matters. e.g. it should be: `YH280_ImageList_Ch01.txt`
+Here the data structure is:
+
+```
+expRootDir/stitchedImages_100
+expRootDir/MASIV_DIR/ymlfile
+expRootDir/MASIV_DIR/stitchedImagefiles
+```
