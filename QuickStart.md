@@ -40,6 +40,6 @@ Here the data structure is:
 
 ```
 expRootDir/stitchedImages_100
-expRootDir/MASIV_DIR/ymlfile
-expRootDir/MASIV_DIR/stitchedImagefiles
+expRootDir/MASIV_DIR/ymlfile.yml
+expRootDir/MASIV_DIR/XXX_ImageList_Ch0X.txt
 ```
