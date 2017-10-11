@@ -1,4 +1,4 @@
-1. A text file listing the location of the stitched images needs to be created. e.g. If data were stitched with [StitchIt](https://github.com/BaselLaserMouse/StitchIt) then use ``generate_MaSIV_list`` from that package: ``cd`` to the data directory in MATLAB and run ``generate_MaSIV_list('stitchedImages_100')``or whatever the directory name is for your stitched images.
+1. A text file listing the location of the stitched images needs to be created. e.g. If data were stitched with [StitchIt](https://github.com/BaselLaserMouse/StitchIt) then use ``generate_MaSIV_list`` from that package: First ``cd`` to the data directory in MATLAB and then run ``generate_MaSIV_list('stitchedImages_100')``or whatever the directory name is for your stitched images.
 2. From the MATLAB command line run 'masiv'
 3. With the GUI windows that pops up, select the base path of the stitched experiment you would like to view. This is the directory that contains the master Mosaic file, the stitched images sub-directory, and the text files you made in the first step. 
 4. If you have already run MaSIV on this data set you will be able to select the down-sampled stack to work with. 
