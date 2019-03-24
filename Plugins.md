@@ -23,7 +23,7 @@ plugins:
 You are now ready to install plugins. 
 Currently the following external plugins are available:
 
-* [neurite tracer](https://github.com/raacampbell/neuriteTracer)
+* [neurite tracer](https://github.com/SainsburyWellcomeCentre/neuriteTracer)
 * [cell counter](https://github.com/alexanderbrown/masiv-cell-counter)
 * [nifi display](https://github.com/alexanderbrown/masiv-nifti-display)
 * [three channel overlay](https://github.com/alexanderbrown/masiv-three-channel-overlay)
